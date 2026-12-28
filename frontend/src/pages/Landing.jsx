@@ -2,6 +2,7 @@ import React from 'react';
 import { useNavigate } from 'react-router-dom';
 import { motion } from 'framer-motion';
 import mapBg from '../assets/map_bg.png';
+import { DeveloperCredit } from '../components/DeveloperCredit';
 
 // Icons
 const IconEnvelope = () => (
@@ -257,6 +258,10 @@ export function Landing() {
             <IconWorld />
             <IconEnvelope />
             <IconWorld />
+         </div>
+
+         <div className="mb-6">
+            <DeveloperCredit />
          </div>
 
          <p className="font-sans text-[10px] uppercase tracking-widest text-on-surface-variant/30">© 2024 KHITAB. CRAFTED FOR SLOW THOUGHTS.</p>

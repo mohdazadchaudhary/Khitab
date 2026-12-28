@@ -1,6 +1,7 @@
 import React, { useState, useEffect } from 'react';
 import { useAuth } from '../context/AuthContext';
 import { useNavigate } from 'react-router-dom';
+import { DeveloperCredit } from '../components/DeveloperCredit';
 
 export function Settings() {
   const { profileData, saveProfile } = useAuth();
@@ -295,6 +296,10 @@ export function Settings() {
             </div>
           )}
         </div>
+      </div>
+
+      <div className="mx-auto mt-16 max-w-6xl border-t border-outline-variant/20 pt-6 text-center">
+        <DeveloperCredit />
       </div>
     </div>
   );

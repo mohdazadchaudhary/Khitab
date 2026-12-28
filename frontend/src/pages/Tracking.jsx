@@ -3,6 +3,7 @@ import { useAuth } from '../context/AuthContext';
 import { useQuery } from '@tanstack/react-query';
 import { fetchInTransitApi } from '../services/letterApi';
 import { BaseMap } from '../components/BaseMap';
+import { DeveloperCredit } from '../components/DeveloperCredit';
 import { Marker, Polyline, Popup } from 'react-leaflet';
 import L from 'leaflet';
 
@@ -193,6 +194,10 @@ export function Tracking() {
             </div>
         )}
       </section>
+
+      <div className="border-t border-outline-variant/20 py-4 text-center">
+        <DeveloperCredit />
+      </div>
     </div>
   );
 }

@@ -3,6 +3,7 @@ import { useNavigate, Link } from 'react-router-dom';
 import { useAuth } from '../context/AuthContext';
 import { db } from '../firebase/config';
 import { doc, setDoc } from 'firebase/firestore';
+import { DeveloperCredit } from '../components/DeveloperCredit';
 
 export function Signup() {
   const { signup } = useAuth();
@@ -121,6 +122,9 @@ export function Signup() {
             Already have letters waiting?{' '}
             <Link to="/login" className="text-primary hover:underline">Unlock them</Link>
           </p>
+          <div className="mt-8 text-center">
+            <DeveloperCredit />
+          </div>
         </div>
       </div>
     </div>

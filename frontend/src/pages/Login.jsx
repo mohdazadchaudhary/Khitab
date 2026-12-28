@@ -1,6 +1,7 @@
 import React, { useState } from 'react';
 import { useNavigate, Link } from 'react-router-dom';
 import { useAuth } from '../context/AuthContext';
+import { DeveloperCredit } from '../components/DeveloperCredit';
 
 export function Login() {
   const [email, setEmail] = useState('');
@@ -76,6 +77,9 @@ export function Login() {
             No envelope yet?{' '}
             <Link to="/signup" className="text-primary hover:underline">Draft one</Link>
           </p>
+          <div className="mt-8 text-center">
+            <DeveloperCredit />
+          </div>
         </div>
       </div>
     </div>

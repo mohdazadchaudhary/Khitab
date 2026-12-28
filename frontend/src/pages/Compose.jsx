@@ -1,6 +1,7 @@
 import React, { useEffect, useState } from 'react';
 import { useNavigate } from 'react-router-dom';
 import { useComposeViewModel } from '../viewmodels/useComposeViewModel';
+import { DeveloperCredit } from '../components/DeveloperCredit';
 
 // Icons
 const IconBack = () => (
@@ -231,6 +232,10 @@ export function Compose() {
           </div>
         </div>
       </main>
+
+      <footer className="border-t border-outline-variant/20 py-4 text-center">
+        <DeveloperCredit />
+      </footer>
     </div>
   );
 }

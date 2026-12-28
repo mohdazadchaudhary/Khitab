@@ -1,6 +1,7 @@
 import React, { useState } from 'react';
 import { useNavigate } from 'react-router-dom';
 import { useAuth } from '../context/AuthContext';
+import { DeveloperCredit } from '../components/DeveloperCredit';
 import { useDashboardViewModel } from '../viewmodels/useDashboardViewModel';
 import { Explore } from './Explore';
 import { Profile } from './Profile';
@@ -389,6 +390,12 @@ export function Dashboard() {
             </>
           )}
         </div>
+
+        {showLetterList && (
+          <div className="border-t border-outline-variant/20 px-6 py-3 text-center flex-shrink-0">
+            <DeveloperCredit />
+          </div>
+        )}
       </main>
 
       <LetterModal letter={selectedLetter} onClose={() => setSelectedLetter(null)} />

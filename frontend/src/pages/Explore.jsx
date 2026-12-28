@@ -4,6 +4,7 @@ import { useAuth } from '../context/AuthContext';
 import { useQuery } from '@tanstack/react-query';
 import { fetchExploreUsersApi } from '../services/letterApi';
 import { BaseMap } from '../components/BaseMap';
+import { DeveloperCredit } from '../components/DeveloperCredit';
 import { Marker, Popup } from 'react-leaflet';
 import L from 'leaflet';
 
@@ -116,6 +117,10 @@ export function Explore() {
               <p className="font-serif italic text-3xl text-on-surface-variant/30">No souls found matching your search.</p>
             </div>
           )}
+        </div>
+
+        <div className="mt-16 border-t border-outline-variant/20 pt-6 text-center">
+          <DeveloperCredit />
         </div>
       </div>
     </div>

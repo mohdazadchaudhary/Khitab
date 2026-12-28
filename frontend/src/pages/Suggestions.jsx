@@ -3,6 +3,7 @@ import { useAuth } from '../context/AuthContext';
 import { useQuery } from '@tanstack/react-query';
 import { fetchSuggestionsApi } from '../services/letterApi';
 import { useNavigate } from 'react-router-dom';
+import { DeveloperCredit } from '../components/DeveloperCredit';
 
 const AVATARS_BG = ['bg-amber-100', 'bg-teal-50', 'bg-rose-50', 'bg-indigo-50'];
 
@@ -74,6 +75,10 @@ export function Suggestions() {
           <p className="font-sans text-[10px] uppercase tracking-widest text-on-surface-variant opacity-60">Check back tomorrow for fresh souls.</p>
         </div>
       )}
+
+      <div className="mt-12 border-t border-outline-variant/20 pt-6 text-center">
+        <DeveloperCredit />
+      </div>
     </div>
   );
 }

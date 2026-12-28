@@ -1,6 +1,7 @@
 import React from 'react';
 import { useAuth } from '../context/AuthContext';
 import { useNavigate } from 'react-router-dom';
+import { DeveloperCredit } from '../components/DeveloperCredit';
 
 export function Profile() {
   const { profileData, currentUser } = useAuth();
@@ -157,6 +158,9 @@ export function Profile() {
               <a href="#">Privacy</a>
               <a href="#">Terms</a>
               <a href="#">Our Story</a>
+           </div>
+           <div className="mb-6">
+              <DeveloperCredit />
            </div>
            <p className="font-sans text-[8px] uppercase tracking-widest text-on-surface-variant/30">© 2024 KHITAB. CRAFTED FOR SLOW THOUGHTS.</p>
         </footer>
